@@ -1,0 +1,5 @@
+{
+  "name": "Stream Overlay Receiver",
+  "description": "A web-based dashboard simulating a real-time video stream overlay receiver application.",
+  "requestFramePermissions": ["camera"]
+}
